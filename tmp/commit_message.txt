@@ -1,13 +1,12 @@
-feat(isaac-ai-robot-brain): Implement planning for AI-Robot Brain module
+feat(vla-llm-robotics): Create specification for VLA module
 
-This commit completes the planning phase for "Module 3: The AI-Robot Brain (NVIDIA Isaac™)".
+This commit creates the feature specification for "Module 4: Vision-Language-Action (VLA)".
 
-The planning included:
-- Filling the `plan.md` with a summary, technical context, and a constitution check.
-- Creating `research.md` to document initial research findings.
-- Creating `data-model.md` to describe key conceptual entities.
-- Creating `contracts/ros2_isaac_contracts.md` to define ROS 2 topic and service interfaces.
-- Creating `quickstart.md` for environmental setup and a basic example.
-- Updating the agent's context (`GEMINI.md`) with new technologies.
+The specification includes:
+- User scenarios and testing.
+- Functional requirements.
+- Key entities involved.
+- Measurable success criteria.
 
-The plan is now ready for the task generation phase.
+A quality checklist for the specification has also been generated and validated.
+The specification is now ready for the planning phase.
