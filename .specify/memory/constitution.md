@@ -1,55 +1,90 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: None (initial creation) -> 1.0.0
+Modified principles: All (initial population)
+Added sections: Key Standards, Constraints, Success Criteria
+Removed sections: None
+Templates requiring updates:
+  - .specify/templates/plan-template.md: ⚠ pending
+  - .specify/templates/spec-template.md: ⚠ pending
+  - .specify/templates/tasks-template.md: ⚠ pending
+  - .specify/templates/adr-template.md: ⚠ pending
+  - .specify/templates/agent-file-template.md: ⚠ pending
+  - .specify/templates/checklist-template.md: ⚠ pending
+  - .specify/templates/phr-template.prompt.md: ⚠ pending
+  - .specify/templates/plan-template.md: ⚠ pending
+  - .specify/templates/spec-template.md: ⚠ pending
+  - .specify/templates/tasks-template.md: ⚠ pending
+Follow-up TODOs: None
+-->
+# Physical AI & Humanoid Robotics Book + RAG Chatbot Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Accurate Robotics Concepts
+Focus on ROS 2, Gazebo, Isaac Sim, Unity, VLA concepts.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clear, Modular Learning
+Content organized per course module to facilitate clear and progressive learning.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Reproducible Instructions and Workflows
+All instructions, code, and configurations must be fully reproducible by users.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Spec-Driven Development
+The project development must strictly follow the specify → plan → task → implement methodology.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. No Hallucination
+All content, especially for the RAG chatbot, must strictly adhere to and only extract information from official documentation and the book content itself.
 
-### [PRINCIPLE_6_NAME]
+## Key Standards
 
+### I. Citations
+All technical claims and code examples must be explicitly cited, referencing official documentation for ROS, Isaac, Jetson, Unitree, and OpenAI.
 
-[PRINCIPLE__DESCRIPTION]
+### II. Code Quality
+All Python code and configuration files provided must be functional, runnable, and tested.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### III. Architecture Pattern
+The architectural implementation must adhere to a "Digital Twin → Edge Kit → Robot Deployment" paradigm.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### IV. Embedded RAG Chatbot Stack
+The embedded RAG chatbot must be built using OpenAI Agents, FastAPI, Neon, and Qdrant.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Constraints
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### I. Platform and Deployment
+The book will be built with Docusaurus v3, using MDX/Markdown, and deployed via GitHub Pages.
+
+### II. Content Structure
+The book must consist of exactly 4 modules, each containing 4–6 chapters.
+
+### III. Mandatory Implementations
+The book content and associated code must include practical implementations of simulations, ROS 2 pipelines, and Isaac workflows.
+
+### IV. Exclusions
+Topics explicitly excluded from the scope are unrelated AI ethics discussions, C++ robotics, and industrial robot certifications.
+
+## Success Criteria
+
+### I. Functional Deliverables
+Both the Physical AI & Humanoid Robotics Book and the accompanying RAG chatbot must be fully functional upon completion.
+
+### II. User Experience
+Users must be able to complete all modules without confusion, demonstrating clear understanding and application of concepts.
+
+### III. Simulation Fidelity
+All documented simulations must run successfully and as expected, reflecting the instructional content accurately.
+
+### IV. Chatbot Accuracy
+The RAG chatbot must exclusively answer questions based on the content of the book, preventing any external information or hallucination.
+
+### V. Deployment Success
+The entire project must successfully deploy and be accessible via GitHub Pages.
+
+### VI. Capstone Functionality
+The capstone project must demonstrate a functional pipeline: voice command → VLA → ROS 2 → simulated humanoid completing tasks.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes all other project practices. Any amendments require formal documentation, approval, and a clear migration plan. All Pull Requests (PRs) and code reviews must verify compliance with these principles, standards, constraints, and success criteria. Complexity must always be justified.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-10 | **Last Amended**: 2025-12-10
