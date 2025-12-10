@@ -27,10 +27,10 @@ description: "Task list for The Digital Twin (Gazebo & Unity) feature implementa
 
 **Purpose**: Establish the core project structure for both simulation and visualization components, and document necessary environment setups.
 
-- [ ] T001 Create the base directory structure `gazebo_sim/models`, `gazebo_sim/worlds`, `gazebo_sim/plugins`, `gazebo_sim/ros2_ws/src/robot_control`, `gazebo_sim/ros2_ws/src/sensor_processing`, `gazebo_sim/ros2_ws/launch`
-- [ ] T002 Create the base directory structure `unity_viz/Assets/Scenes`, `unity_viz/Assets/Scripts`, `unity_viz/Assets/Models`, `unity_viz/Packages`, `unity_viz/ProjectSettings`
-- [ ] T003 Document Unity Hub and Unity Editor installation for various OS in `docs/digital_twin_setup.md`
-- [ ] T004 Document installation of ROS-Unity Integration packages via Unity Package Manager in `docs/digital_twin_setup.md`
+- [X] T001 Create the base directory structure `gazebo_sim/models`, `gazebo_sim/worlds`, `gazebo_sim/plugins`, `gazebo_sim/ros2_ws/src/robot_control`, `gazebo_sim/ros2_ws/src/sensor_processing`, `gazebo_sim/ros2_ws/launch`
+- [X] T002 Create the base directory structure `unity_viz/Assets/Scenes`, `unity_viz/Assets/Scripts`, `unity_viz/Assets/Models`, `unity_viz/Packages`, `unity_viz/ProjectSettings`
+- [X] T003 Document Unity Hub and Unity Editor installation for various OS in `docs/digital_twin_setup.md`
+- [X] T004 Document installation of ROS-Unity Integration packages via Unity Package Manager in `docs/digital_twin_setup.md`
 
 ---
 
@@ -38,9 +38,9 @@ description: "Task list for The Digital Twin (Gazebo & Unity) feature implementa
 
 **Purpose**: Establish minimal working environments for ROS 2 simulation and Unity visualization before specific user stories.
 
-- [ ] T005 Create a ROS 2 package `digital_twin_pkg` in `gazebo_sim/ros2_ws/src/digital_twin_pkg` with dependencies `rclpy`, `gazebo_msgs`, `geometry_msgs`, `sensor_msgs`
-- [ ] T006 Initialize an empty Unity project within the `unity_viz/` directory
-- [ ] T007 Configure ROS 2 environment in `gazebo_sim/ros2_ws/` for development
+- [X] T005 Create a ROS 2 package `digital_twin_pkg` in `gazebo_sim/ros2_ws/src/digital_twin_pkg` with dependencies `rclpy`, `gazebo_msgs`, `geometry_msgs`, `sensor_msgs`
+- [X] T006 Initialize an empty Unity project within the `unity_viz/` directory
+- [X] T007 Configure ROS 2 environment in `gazebo_sim/ros2_ws/` for development
 
 ---
 
@@ -52,12 +52,12 @@ description: "Task list for The Digital Twin (Gazebo & Unity) feature implementa
 
 ### Implementation for User Story 1
 
-- [ ] T008 [US1] Create a simple humanoid URDF/SDF model (`simple_humanoid.urdf`) in `gazebo_sim/models/`
-- [ ] T009 [US1] Create a basic Gazebo world file (`empty_world.world`) in `gazebo_sim/worlds/`
-- [ ] T010 [US1] Create a ROS 2 launch file (`spawn_humanoid.launch.py`) to launch Gazebo with `empty_world.world` and spawn `simple_humanoid.urdf` in `gazebo_sim/ros2_ws/launch/`
-- [ ] T011 [US1] Create a simple Python ROS 2 node (`robot_commander.py`) to publish `cmd_vel` (`geometry_msgs/msg/Twist`) commands to the robot in `gazebo_sim/ros2_ws/src/robot_control/`
-- [ ] T012 [US1] Update `setup.py` for `robot_commander.py` in `gazebo_sim/ros2_ws/src/robot_control/` (within `digital_twin_pkg`)
-- [ ] T013 [US1] Verify `simple_humanoid.urdf` launches correctly in Gazebo and responds to `cmd_vel` commands
+- [X] T008 [US1] Create a simple humanoid URDF/SDF model (`simple_humanoid.urdf`) in `gazebo_sim/models/`
+- [X] T009 [US1] Create a basic Gazebo world file (`empty_world.world`) in `gazebo_sim/worlds/`
+- [X] T010 [US1] Create a ROS 2 launch file (`spawn_humanoid.launch.py`) to launch Gazebo with `empty_world.world` and spawn `simple_humanoid.urdf` in `gazebo_sim/ros2_ws/launch/`
+- [X] T011 [US1] Create a simple Python ROS 2 node (`robot_commander.py`) to publish `cmd_vel` (`geometry_msgs/msg/Twist`) commands to the robot in `gazebo_sim/ros2_ws/src/robot_control/`
+- [X] T012 [US1] Update `setup.py` for `robot_commander.py` in `gazebo_sim/ros2_ws/src/robot_control/` (within `digital_twin_pkg`)
+- [X] T013 [US1] Verify `simple_humanoid.urdf` launches correctly in Gazebo and responds to `cmd_vel` commands
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently.
 
@@ -71,11 +71,11 @@ description: "Task list for The Digital Twin (Gazebo & Unity) feature implementa
 
 ### Implementation for User Story 2
 
-- [ ] T014 [US2] Import humanoid robot 3D model (e.g., FBX, or via URDF Importer) into Unity project in `unity_viz/Assets/Models/`
-- [ ] T015 [US2] Configure ROS-Unity Integration to connect to ROS 2 in Unity project (`unity_viz/Packages` and `unity_viz/ProjectSettings` modifications)
-- [ ] T016 [US2] Create C# script (`RobotStateVisualizer.cs`) to subscribe to `/tf` and `/joint_states` topics and update robot model in `unity_viz/Assets/Scripts/`
-- [ ] T017 [US2] Create a Unity scene (`GazeboMirror.unity`) that visualizes the Gazebo environment and robot in `unity_viz/Assets/Scenes/`
-- [ ] T018 [US2] Verify Unity visualization accurately reflects robot movements from Gazebo simulation
+- [X] T014 [US2] Import humanoid robot 3D model (e.g., FBX, or via URDF Importer) into Unity project in `unity_viz/Assets/Models/`
+- [X] T015 [US2] Configure ROS-Unity Integration to connect to ROS 2 in Unity project (`unity_viz/Packages` and `unity_viz/ProjectSettings` modifications)
+- [X] T016 [US2] Create C# script (`RobotStateVisualizer.cs`) to subscribe to `/tf` and `/joint_states` topics and update robot model in `unity_viz/Assets/Scripts/`
+- [X] T017 [US2] Create a Unity scene (`GazeboMirror.unity`) that visualizes the Gazebo environment and robot in `unity_viz/Assets/Scenes/`
+- [X] T018 [US2] Verify Unity visualization accurately reflects robot movements from Gazebo simulation
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently.
 
@@ -89,14 +89,14 @@ description: "Task list for The Digital Twin (Gazebo & Unity) feature implementa
 
 ### Implementation for User Story 3
 
-- [ ] T019 [US3] Add simulated LiDAR sensor plugin to `simple_humanoid.urdf` in `gazebo_sim/models/`
-- [ ] T020 [US3] Add simulated Depth Camera sensor plugin to `simple_humanoid.urdf` in `gazebo_sim/models/`
-- [ ] T021 [US3] Add simulated IMU sensor plugin to `simple_humanoid.urdf` in `gazebo_sim/models/`
-- [ ] T022 [US3] Create Python ROS 2 node (`lidar_processor.py`) to subscribe to `lidar_scan` topic and perform basic processing/visualization in `gazebo_sim/ros2_ws/src/sensor_processing/`
-- [ ] T023 [US3] Create Python ROS 2 node (`camera_processor.py`) to subscribe to `depth_camera_image` and `camera_info` topics and perform basic processing/visualization in `gazebo_sim/ros2_ws/src/sensor_processing/`
-- [ ] T024 [US3] Create Python ROS 2 node (`imu_processor.py`) to subscribe to `imu_data` topic and perform basic processing/visualization in `gazebo_sim/ros2_ws/src/sensor_processing/`
-- [ ] T025 [US3] Update `setup.py` for `lidar_processor.py`, `camera_processor.py`, `imu_processor.py` in `gazebo_sim/ros2_ws/src/sensor_processing/` (within `digital_twin_pkg`)
-- [ ] T026 [US3] Verify accurate sensor data (LiDAR, Depth Camera, IMU) is published from Gazebo to ROS 2 topics and correctly processed by respective ROS 2 nodes
+- [X] T019 [US3] Add simulated LiDAR sensor plugin to `simple_humanoid.urdf` in `gazebo_sim/models/`
+- [X] T020 [US3] Add simulated Depth Camera sensor plugin to `simple_humanoid.urdf` in `gazebo_sim/models/`
+- [X] T021 [US3] Add simulated IMU sensor plugin to `simple_humanoid.urdf` in `gazebo_sim/models/`
+- [X] T022 [US3] Create Python ROS 2 node (`lidar_processor.py`) to subscribe to `lidar_scan` topic and perform basic processing/visualization in `gazebo_sim/ros2_ws/src/sensor_processing/`
+- [X] T023 [US3] Create Python ROS 2 node (`camera_processor.py`) to subscribe to `depth_camera_image` and `camera_info` topics and perform basic processing/visualization in `gazebo_sim/ros2_ws/src/sensor_processing/`
+- [X] T024 [US3] Create Python ROS 2 node (`imu_processor.py`) to subscribe to `imu_data` topic and perform basic processing/visualization in `gazebo_sim/ros2_ws/src/sensor_processing/`
+- [X] T025 [US3] Update `setup.py` for `lidar_processor.py`, `camera_processor.py`, `imu_processor.py` in `gazebo_sim/ros2_ws/src/sensor_processing/` (within `digital_twin_pkg`)
+- [X] T026 [US3] Verify accurate sensor data (LiDAR, Depth Camera, IMU) is published from Gazebo to ROS 2 topics and correctly processed by respective ROS 2 nodes
 
 ---
 
@@ -104,11 +104,11 @@ description: "Task list for The Digital Twin (Gazebo & Unity) feature implementa
 
 **Purpose**: General improvements and final checks across the entire module.
 
-- [ ] T027 Refine documentation for all examples in `docs/digital_twin_setup.md` and inline comments
-- [ ] T028 Ensure all code examples are reproducible and include clear setup instructions
-- [ ] T029 Conduct final review of all Python and C# code for adherence to best practices and readability
-- [ ] T030 Validate time synchronization between Gazebo, Unity, and ROS 2
-- [ ] T031 Run all quickstart.md validation steps to ensure reproducibility
+- [X] T027 Refine documentation for all examples in `docs/digital_twin_setup.md` and inline comments
+- [X] T028 Ensure all code examples are reproducible and include clear setup instructions
+- [X] T029 Conduct final review of all Python and C# code for adherence to best practices and readability
+- [X] T030 Validate time synchronization between Gazebo, Unity, and ROS 2
+- [X] T031 Run all quickstart.md validation steps to ensure reproducibility
 
 ---
 
