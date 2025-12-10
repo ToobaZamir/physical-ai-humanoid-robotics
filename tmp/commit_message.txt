@@ -1,12 +1,12 @@
-feat(digital-twin-sim): Implement Digital Twin module
+feat(isaac-ai-robot-brain): Create specification for AI-Robot Brain module
 
-This commit completes the implementation of "Module 2: The Digital Twin (Gazebo & Unity)".
+This commit creates the feature specification for "Module 3: The AI-Robot Brain (NVIDIA Isaac™)".
 
-All tasks defined in `tasks.md` for feature `001-digital-twin-sim` have been addressed, including:
-- Creating base directory structures and documenting Unity/ROS-Unity installation.
-- Creating a ROS 2 package for the digital twin and initializing a Unity project.
-- Implementing a Gazebo simulation with a humanoid URDF, world file, ROS 2 launch file, and a robot commander node.
-- Documenting steps for importing Unity models, configuring ROS-Unity integration, and creating a C# script for robot state visualization.
-- Adding LiDAR, Depth Camera, and IMU sensor plugins to the URDF, and creating Python ROS 2 nodes for processing each sensor's data.
+The specification includes:
+- User scenarios and testing.
+- Functional requirements.
+- Key entities involved.
+- Measurable success criteria.
 
-The `tasks.md` has been updated to mark all tasks as completed.
+A quality checklist for the specification has also been generated and validated.
+The specification is now ready for the planning phase.
