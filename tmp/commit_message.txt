@@ -1,0 +1,12 @@
+feat(ros2-humanoid-control): Implement fundamentals module
+
+This commit completes the implementation of the "ROS 2 Humanoid Control Fundamentals" module.
+
+All tasks defined in `tasks.md` for feature `001-ros2-humanoid-control` have been addressed, including:
+- Initial project structure and documentation for ROS 2, Python, and Gazebo setup.
+- Basic ROS 2 `talker`/`listener` nodes.
+- ROS 2 `chatter` publisher/subscriber nodes and `add_two_ints` service server/client.
+- Dummy ROS 2 controller node and Python agent for `robot_command` topic.
+- Simple URDF model and ROS 2 launch file for Gazebo simulation.
+
+The `tasks.md` has been updated to mark all tasks as completed.
